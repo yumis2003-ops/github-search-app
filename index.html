@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="global-nav">
+        <span>GitHub Search Pro</span>
+    </nav>
+
+    <section class="hero-section">
+        <h1 class="hero-title">Find developers.</h1>
+        <p class="hero-subtitle">Search the world's largest developer platform.</p>
+        
+        <div class="search-container">
+            <input type="text" id="searchInput" class="search-input" placeholder="Enter GitHub username" autocomplete="off">
+            <button id="searchBtn" class="button-primary">Search</button>
+        </div>
+        <div id="loading" class="loading">Searching...</div>
+        <div id="error" class="error-message">User not found.</div>
+    </section>
+
+    <section class="results-section">
+        <div id="userCard" class="store-utility-card">
+            <img id="userAvatar" class="user-avatar" src="" alt="User Avatar">
+            <h2 id="userName" class="user-name"></h2>
+            <p id="userLogin" class="user-login"></p>
+            <p id="userBio" class="user-bio"></p>
+            
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span id="userRepos" class="stat-value"></span>
+                    <span class="stat-label">Repos</span>
+                </div>
+                <div class="stat-item">
+                    <span id="userFollowers" class="stat-value"></span>
+                    <span class="stat-label">Followers</span>
+                </div>
+                <div class="stat-item">
+                    <span id="userFollowing" class="stat-value"></span>
+                    <span class="stat-label">Following</span>
+                </div>
+            </div>
+            
+            <a id="userProfileBtn" href="#" target="_blank" class="button-primary" style="text-decoration: none;">View Profile</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

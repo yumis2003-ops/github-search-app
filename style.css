@@ -1,0 +1,246 @@
+:root {
+  --primary: #0066cc;
+  --primary-focus: #0071e3;
+  --primary-on-dark: #2997ff;
+  --ink: #1d1d1f;
+  --body: #1d1d1f;
+  --body-on-dark: #ffffff;
+  --body-muted: #cccccc;
+  --ink-muted-80: #333333;
+  --ink-muted-48: #7a7a7a;
+  --divider-soft: #f0f0f0;
+  --hairline: #e0e0e0;
+  --canvas: #ffffff;
+  --canvas-parchment: #f5f5f7;
+  --surface-pearl: #fafafc;
+  --surface-tile-1: #272729;
+  --surface-black: #000000;
+  --on-primary: #ffffff;
+  --on-dark: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background-color: var(--canvas-parchment);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+}
+
+/* global-nav */
+.global-nav {
+  background-color: var(--surface-black);
+  color: var(--on-dark);
+  height: 44px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  font-size: 12px;
+  letter-spacing: -0.12px;
+}
+.global-nav span {
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+/* Section */
+.hero-section {
+  background-color: var(--canvas);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1.07;
+  letter-spacing: -0.28px;
+  margin: 0 0 16px 0;
+}
+
+.hero-subtitle {
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.14;
+  letter-spacing: 0.196px;
+  margin: 0 0 40px 0;
+  color: var(--ink-muted-80);
+}
+
+/* Search Input */
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.search-input {
+  flex: 1;
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-size: 17px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 9999px;
+  padding: 12px 20px;
+  height: 44px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-input:focus {
+  border-color: var(--primary-focus);
+}
+
+.button-primary {
+  background-color: var(--primary);
+  color: var(--on-primary);
+  font-size: 17px;
+  font-weight: 400;
+  border: none;
+  border-radius: 9999px;
+  padding: 11px 22px;
+  cursor: pointer;
+  transition: transform 0.1s, background-color 0.2s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.button-primary:active {
+  transform: scale(0.95);
+}
+
+/* Results Section */
+.results-section {
+  background-color: var(--canvas-parchment);
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+  min-height: 50vh;
+}
+
+.store-utility-card {
+  background-color: var(--canvas);
+  border: 1px solid var(--hairline);
+  border-radius: 18px;
+  padding: 32px 24px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: none;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.store-utility-card.active {
+  display: flex;
+}
+
+.user-avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  margin-bottom: 24px;
+  box-shadow: rgba(0, 0, 0, 0.22) 3px 5px 30px 0; /* system product-shadow */
+  object-fit: cover;
+}
+
+.user-name {
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1.47;
+  letter-spacing: -0.374px;
+  margin: 0 0 4px 0;
+}
+
+.user-login {
+  font-size: 21px;
+  font-weight: 600;
+  color: var(--ink-muted-80);
+  margin: 0 0 16px 0;
+}
+
+.user-bio {
+  font-size: 17px;
+  line-height: 1.47;
+  letter-spacing: -0.374px;
+  margin: 0 0 32px 0;
+  color: var(--ink);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  width: 100%;
+  border-top: 1px solid var(--divider-soft);
+  padding-top: 24px;
+  margin-bottom: 32px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-value {
+  font-size: 21px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.231px;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: var(--ink-muted-80);
+  margin-top: 4px;
+}
+
+.error-message {
+  color: #ff3b30;
+  font-size: 17px;
+  margin-top: 24px;
+  display: none;
+}
+.error-message.active {
+  display: block;
+}
+
+.loading {
+  font-size: 17px;
+  color: var(--ink-muted-80);
+  display: none;
+  margin-top: 24px;
+}
+.loading.active {
+  display: block;
+}
+
+/* responsive */
+@media (max-width: 640px) {
+  .hero-title {
+    font-size: 34px;
+  }
+  .hero-subtitle {
+    font-size: 21px;
+  }
+  .store-utility-card {
+    padding: 24px 16px;
+  }
+  .user-avatar {
+    width: 120px;
+    height: 120px;
+  }
+  .user-name {
+    font-size: 28px;
+  }
+}
